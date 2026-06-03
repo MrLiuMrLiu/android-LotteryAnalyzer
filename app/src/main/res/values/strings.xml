@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">彩票分析</string>
+    <string name="lottery_ssq">双色球</string>
+    <string name="lottery_dlt">大乐透</string>
+    <string name="sync_data">同步数据</string>
+    <string name="generate_prediction">生成预测</string>
+    <string name="tab_home">首页</string>
+    <string name="tab_history">历史</string>
+    <string name="tab_analysis">分析</string>
+    <string name="tab_prediction">预测</string>
+    <string name="tab_mine">我的</string>
+    <string name="rational_lottery">理性购彩，量力而行</string>
+</resources>
